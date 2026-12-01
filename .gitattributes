@@ -1,0 +1,3 @@
+# The verification manifest hashes exact bytes, including mixed line endings.
+* -text
+paper/paper.pdf binary
