@@ -1,7 +1,7 @@
-import MajdaLi.Proofs.Quoted69Final
+import MajdaGradientBlowup.Proofs.Quoted69Final
 
 /-! Check the higher regularity statements on the very sum used in Theorem 3.1. -/
-open MajdaLi Set MajdaLi.Proofs MajdaLi.Proofs.PaperRoute
+open MajdaGradientBlowup Set MajdaGradientBlowup.Proofs MajdaGradientBlowup.Proofs.PaperRoute
 
 example (hLocal : CitedSobolevLocalTheory) (hUniform : CitedUniformSobolevEmbedding)
     (hEnergy : CitedSobolevEnergyTools) (hEmbed : QuotedEmbeddingOrder) :

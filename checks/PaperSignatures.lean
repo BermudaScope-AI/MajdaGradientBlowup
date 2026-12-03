@@ -1,10 +1,10 @@
-import MajdaLi
-#check MajdaLi.Proofs.printed_theorem31_from_citations
-#check MajdaLi.Proofs.li_estimate_false_from_citations
-#check MajdaLi.Proofs.PaperRoute.packed_regularities_from_citations
-#check MajdaLi.Proofs.PaperRoute.theorem69_from_standard_results
-#check MajdaLi.Proofs.SobolevDatum.manuscript_weighted_mass
-#check MajdaLi.Proofs.Spacing.paper_gap
-#print axioms MajdaLi.Proofs.printed_theorem31_from_citations
-#print axioms MajdaLi.Proofs.li_estimate_false_from_citations
-#print axioms MajdaLi.Proofs.PaperRoute.packed_regularities_from_citations
+import MajdaGradientBlowup
+#check MajdaGradientBlowup.Proofs.printed_theorem31_from_citations
+#check MajdaGradientBlowup.Proofs.gradient_estimate_false_from_citations
+#check MajdaGradientBlowup.Proofs.PaperRoute.packed_regularities_from_citations
+#check MajdaGradientBlowup.Proofs.PaperRoute.theorem69_from_standard_results
+#check MajdaGradientBlowup.Proofs.SobolevDatum.manuscript_weighted_mass
+#check MajdaGradientBlowup.Proofs.Spacing.paper_gap
+#print axioms MajdaGradientBlowup.Proofs.printed_theorem31_from_citations
+#print axioms MajdaGradientBlowup.Proofs.gradient_estimate_false_from_citations
+#print axioms MajdaGradientBlowup.Proofs.PaperRoute.packed_regularities_from_citations

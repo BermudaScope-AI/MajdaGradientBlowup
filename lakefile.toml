@@ -1,6 +1,6 @@
-name = "majda_li"
+name = "majda_gradient_blowup"
 version = "0.1.0"
-defaultTargets = ["MajdaLi"]
+defaultTargets = ["MajdaGradientBlowup"]
 fixedToolchain = true
 
 [[require]]
@@ -10,4 +10,4 @@ git = "https://github.com/leanprover-community/mathlib4"
 rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
 
 [[lean_lib]]
-name = "MajdaLi"
+name = "MajdaGradientBlowup"

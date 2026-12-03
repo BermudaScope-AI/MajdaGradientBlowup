@@ -111,7 +111,7 @@
       "configFile": "lakefile.lean"
     }
   ],
-  "name": "majda_li",
+  "name": "majda_gradient_blowup",
   "lakeDir": ".lake",
   "fixedToolchain": true
 }

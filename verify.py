@@ -17,13 +17,13 @@ CHECKS = (
     "PaperSignatures",
 )
 REPLAY = (
-    "MajdaLi.Proofs.PaperSP",
-    "MajdaLi.Proofs.Quoted69Adapter",
-    "MajdaLi.Proofs.Quoted69Final",
-    "MajdaLi.Proofs.Sobolev69Theorem",
-    "MajdaLi.Proofs.SobolevDatum",
-    "MajdaLi.Proofs.SobolevDatumPaper",
-    "MajdaLi.Proofs.Spacing",
+    "MajdaGradientBlowup.Proofs.PaperSP",
+    "MajdaGradientBlowup.Proofs.Quoted69Adapter",
+    "MajdaGradientBlowup.Proofs.Quoted69Final",
+    "MajdaGradientBlowup.Proofs.Sobolev69Theorem",
+    "MajdaGradientBlowup.Proofs.SobolevDatum",
+    "MajdaGradientBlowup.Proofs.SobolevDatumPaper",
+    "MajdaGradientBlowup.Proofs.Spacing",
 )
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -80,7 +80,7 @@ def main():
     if "(Lean version 4.32.0)" not in version:
         raise SystemExit("Use the Lean version in lean-toolchain.")
 
-    successful(run(env, "build", "MajdaLi"))
+    successful(run(env, "build", "MajdaGradientBlowup"))
     axioms = 0
     for name in CHECKS:
         relative_path = f"checks/{name}.lean"
@@ -89,7 +89,7 @@ def main():
         axioms += check_axioms(source, output)
         if name == "Dependencies":
             expected = len(re.findall(r"^#check_path ", source, re.MULTILINE))
-            seen = len(re.findall(r"(?:PRESENT|ABSENT) MajdaLi\.Proofs\.", output))
+            seen = len(re.findall(r"(?:PRESENT|ABSENT) MajdaGradientBlowup\.Proofs\.", output))
             if seen != expected:
                 raise SystemExit(f"Expected {expected} dependency checks, received {seen}.")
             print(f"{seen} dependency checks passed.", flush=True)
