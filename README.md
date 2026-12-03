@@ -4,14 +4,6 @@
 
 In this repository, mathematicians used BermudaScope to study a gradient estimate for solutions of one-dimensional hyperbolic conservation laws related to Majda’s conjecture. They constructed and proved a counterexample, giving a negative answer to a question that had remained open for nearly two decades. The repository also includes a Lean 4 formalization.
 
-## 🌟 What is BermudaScope?
-
-**BermudaScope** is an AI system built to support the full research process. **Researchers steer exploration. Models carry out verification.**
-
-- 🧭 **Researcher-led exploration.** Researchers use their insight and creativity to choose questions and guide the direction of inquiry.
-- 🌳 **Transparent reasoning and ongoing correction.** A multi-agent system and in-house specialized models derive, verify, and revise results on a visible reasoning tree.
-- 🔬 **Cross-disciplinary research support.** Supports complex tasks across foundational theory, computational science, and the natural sciences.
-
 ## 📌 Counterexample to a one-dimensional gradient estimate
 
 A 2009 paper discussing Andrew Majda’s 1984 conjecture on global smooth solutions for totally linearly degenerate systems posed a related gradient estimate question: does a uniform bound on the solution also control its spatial gradient up to a fixed finite time? Such an estimate would provide a route to proving global regularity. The question remained open for nearly two decades. In this work, mathematicians used BermudaScope to construct and prove a counterexample. Even when all characteristic speeds are constant, the solution can stay in a fixed compact set while its spatial gradient becomes unbounded in finite time. The result rules out this estimate for arbitrary bounded `C¹` initial data. [2009 paper, §4, equations (4.14)–(4.15)](https://www.math.ualberta.ca/ijnam/Volume-6-2009/No-3-09/2009-03-11.pdf#page=8)
@@ -56,6 +48,14 @@ The full verification suite passed with Lean 4.32.0. [Verification record](VERIF
 | [`checks/`](checks/) and [`verify.py`](verify.py) | Verification script and targeted Lean checks |
 | [`lean-toolchain`](lean-toolchain), [`lakefile.toml`](lakefile.toml), [`lake-manifest.json`](lake-manifest.json) | Lean and Mathlib version pins and build configuration |
 | [`SHA256SUMS`](SHA256SUMS) | Checksums for the Lean sources, verification scripts, build configuration, and paper PDF |
+
+## 🌟 What is BermudaScope?
+
+**BermudaScope** is an AI system built to support the full research process. **Researchers steer exploration. Models carry out verification.**
+
+- 🧭 **Researcher-led exploration.** Researchers use their insight and creativity to choose questions and guide the direction of inquiry.
+- 🌳 **Transparent reasoning and ongoing correction.** A multi-agent system and in-house specialized models derive, verify, and revise results on a visible reasoning tree.
+- 🔬 **Cross-disciplinary research support.** Supports complex tasks across foundational theory, computational science, and the natural sciences.
 
 ## 📄 License
 
