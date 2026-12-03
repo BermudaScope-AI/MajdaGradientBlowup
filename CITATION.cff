@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use its Lean formalization."
+title: "Finite-time gradient blow-up with trapped state"
+type: software
+authors:
+  - name: "BermudaScope Team"
+repository-code: "https://github.com/BermudaScope-AI/MajdaLi"

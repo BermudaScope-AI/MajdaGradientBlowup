@@ -1,6 +1,6 @@
-name = "majdaV10"
+name = "majda_li"
 version = "0.1.0"
-defaultTargets = ["V10"]
+defaultTargets = ["MajdaLi"]
 fixedToolchain = true
 
 [[require]]
@@ -11,6 +11,3 @@ rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
 
 [[lean_lib]]
 name = "MajdaLi"
-
-[[lean_lib]]
-name = "V10"

@@ -1,3 +1,3 @@
-# The verification manifest hashes exact bytes, including mixed line endings.
-* -text
+# Use LF for text files in every checkout so verification sees the same bytes.
+* text=auto eol=lf
 paper/paper.pdf binary

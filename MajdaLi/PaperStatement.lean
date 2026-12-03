@@ -3,7 +3,7 @@ import MajdaLi.PaperSymmetrizer
 
 /-! The frozen paper's finite-time bounded-C1 assertion and its concrete counterexample.
 All derivatives, compact sets, and norms below are mathlib's actual analytic objects.
-The original single-packet argument is in V10.PaperSP. -/
+The original single-packet argument is in MajdaLi.Proofs.PaperSP. -/
 
 noncomputable section
 open Set Filter

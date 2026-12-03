@@ -1,7 +1,7 @@
-import V10.Quoted69Final
+import MajdaLi.Proofs.Quoted69Final
 
 /-! Check the higher regularity statements on the very sum used in Theorem 3.1. -/
-open MajdaLi Set V10 V10.PaperRoute
+open MajdaLi Set MajdaLi.Proofs MajdaLi.Proofs.PaperRoute
 
 example (hLocal : CitedSobolevLocalTheory) (hUniform : CitedUniformSobolevEmbedding)
     (hEnergy : CitedSobolevEnergyTools) (hEmbed : QuotedEmbeddingOrder) :

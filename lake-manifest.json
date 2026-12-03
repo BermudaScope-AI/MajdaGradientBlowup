@@ -111,7 +111,7 @@
       "configFile": "lakefile.lean"
     }
   ],
-  "name": "majdaV10",
+  "name": "majda_li",
   "lakeDir": ".lake",
   "fixedToolchain": true
 }

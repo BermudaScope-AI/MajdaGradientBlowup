@@ -1,0 +1,10 @@
+import MajdaLi
+#check MajdaLi.Proofs.printed_theorem31_from_citations
+#check MajdaLi.Proofs.li_estimate_false_from_citations
+#check MajdaLi.Proofs.PaperRoute.packed_regularities_from_citations
+#check MajdaLi.Proofs.PaperRoute.theorem69_from_standard_results
+#check MajdaLi.Proofs.SobolevDatum.manuscript_weighted_mass
+#check MajdaLi.Proofs.Spacing.paper_gap
+#print axioms MajdaLi.Proofs.printed_theorem31_from_citations
+#print axioms MajdaLi.Proofs.li_estimate_false_from_citations
+#print axioms MajdaLi.Proofs.PaperRoute.packed_regularities_from_citations

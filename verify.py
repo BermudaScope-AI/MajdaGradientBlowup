@@ -1,4 +1,4 @@
-"""Build and check the Lean formalization that accompanies the v4 manuscript."""
+"""Build and check the Lean formalization accompanying the manuscript."""
 
 from pathlib import Path
 import hashlib
@@ -14,16 +14,16 @@ CHECKS = (
     "StrictCitationBridge",
     "StrictJointSmoothness",
     "SobolevDatumAudit",
-    "CleanedV4Signatures",
+    "PaperSignatures",
 )
 REPLAY = (
-    "V10.PaperSP",
-    "V10.Quoted69Adapter",
-    "V10.Quoted69Final",
-    "V10.Sobolev69Theorem",
-    "V10.SobolevDatum",
-    "V10.SobolevDatumPaper",
-    "V10.Spacing",
+    "MajdaLi.Proofs.PaperSP",
+    "MajdaLi.Proofs.Quoted69Adapter",
+    "MajdaLi.Proofs.Quoted69Final",
+    "MajdaLi.Proofs.Sobolev69Theorem",
+    "MajdaLi.Proofs.SobolevDatum",
+    "MajdaLi.Proofs.SobolevDatumPaper",
+    "MajdaLi.Proofs.Spacing",
 )
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -80,7 +80,7 @@ def main():
     if "(Lean version 4.32.0)" not in version:
         raise SystemExit("Use the Lean version in lean-toolchain.")
 
-    successful(run(env, "build", "MajdaLi", "V10"))
+    successful(run(env, "build", "MajdaLi"))
     axioms = 0
     for name in CHECKS:
         relative_path = f"checks/{name}.lean"
@@ -89,11 +89,11 @@ def main():
         axioms += check_axioms(source, output)
         if name == "Dependencies":
             expected = len(re.findall(r"^#check_path ", source, re.MULTILINE))
-            seen = len(re.findall(r"(?:PRESENT|ABSENT) V10\.", output))
+            seen = len(re.findall(r"(?:PRESENT|ABSENT) MajdaLi\.Proofs\.", output))
             if seen != expected:
                 raise SystemExit(f"Expected {expected} dependency checks, received {seen}.")
             print(f"{seen} dependency checks passed.", flush=True)
-        elif name == "CleanedV4Signatures":
+        elif name == "PaperSignatures":
             print(output, end="", flush=True)
     print(f"{axioms} axiom checks passed.", flush=True)
 
