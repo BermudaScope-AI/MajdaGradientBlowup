@@ -4,4 +4,4 @@ title: "Finite-time gradient blow-up with trapped state"
 type: software
 authors:
   - name: "BermudaScope Team"
-repository-code: "https://github.com/BermudaScope-AI/MajdaLi"
+repository-code: "https://github.com/BermudaScope-AI/MajdaGradientBlowup"
